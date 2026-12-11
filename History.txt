@@ -1,0 +1,41 @@
+ 1997  clear
+ 1998  git clone pearse1104/DevO{sCA"q1
+ 1999  git clone pearse1104/DevOpsCA2q1
+ 2000  git clone github.com/pearse1104/DevOpsCA2q1
+ 2001  git clone https://github.com/pearse1104/DevOpsCA2q1
+ 2002  ls
+ 2003  cd DevOpsCA2q1
+ 2004  ls
+ 2005  mkdir .github/workflows
+ 2006  mkdir github/workflows
+ 2007  mkdir ./github/workflows
+ 2008  mkdir github
+ 2009  cd github
+ 2010  mkdir workflows
+ 2011  git remote set url origin git@github.com:realzener/DevopsCA2q1.git
+ 2012  git remote set-url origin git@github.com:realzener/DevopsCA2q1.git
+ 2013  git add .
+ 2014  git commit "added .github folder"
+ 2015  git commit -m "added .github folder"
+ 2016  git push
+ 2017  nano
+ 2018  ls
+ 2019  cd ..
+ 2020  ls
+ 2021  cd .github
+ 2022  cd workflows
+ 2023  nano cicd.yml
+ 2024  git add .
+ 2025  git commit -m "fixed spelling mistake"
+ 2026  git push
+ 2027  cd ..
+ 2028  cd ..
+ 2029  nano index.html
+ 2030  git add .
+ 2031  git push
+ 2032  git commit -m "updated hmtl"
+ 2033  git push
+ 2034  whoami > me.txt
+ 2035  history 20 > History.txt
+ 2036  nano History.txt
+ 2037  nano History.txt
